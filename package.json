@@ -1,5 +1,5 @@
 {
-  "name": "project",
+  "name": "stationpedia",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -7,14 +7,17 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "build:data": "node scripts/build_stationeers_data.js"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.36.0",
-    "@astrojs/starlight-tailwind": "^4.0.1",
-    "@tailwindcss/vite": "^4.0.7",
+    "@astrojs/starlight": "^0.36.1",
+    "@astrojs/vue": "^5.1.1",
+    "@tailwindcss/vite": "^4.1.14",
     "astro": "^5.6.1",
     "sharp": "^0.34.2",
-    "tailwindcss": "^4.0.7"
+    "tailwindcss": "^4.1.14",
+    "vue": "^3.5.22",
+    "xml2js": "^0.6.2"
   }
 }
